@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-lavender-50 via-sky-50 to-peach-50;
+    @apply min-h-screen;
+    @apply font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-lavender-500 text-white rounded-lg transition-colors duration-200 font-medium;
+  }
+
+  .btn-primary:hover {
+    @apply bg-lavender-600;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-white text-gray-700 border border-gray-300 rounded-lg transition-colors duration-200 font-medium;
+  }
+
+  .btn-secondary:hover {
+    @apply bg-gray-50;
+  }
+
+  .btn-danger {
+    @apply px-4 py-2 bg-coral-500 text-white rounded-lg transition-colors duration-200 font-medium;
+  }
+
+  .btn-danger:hover {
+    @apply bg-coral-600;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg transition-all duration-200;
+  }
+
+  .input-field:focus {
+    @apply outline-none ring-2 ring-lavender-400 border-transparent;
+  }
+
+  .card {
+    @apply bg-white rounded-card shadow-card transition-shadow duration-200;
+  }
+
+  .card:hover {
+    @apply shadow-card-hover;
+  }
+
+  .tab-button {
+    @apply px-4 py-3 font-medium text-gray-600 transition-colors duration-200 border-b-2 border-transparent;
+  }
+
+  .tab-button:hover {
+    @apply text-lavender-500;
+  }
+
+  .tab-button-active {
+    @apply px-4 py-3 font-medium text-lavender-600 border-b-2 border-lavender-500;
+  }
+}
